@@ -1,0 +1,6 @@
+torch
+streamlit
+numpy
+pandas
+matplotlib
+nltk
